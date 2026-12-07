@@ -4,12 +4,25 @@ Airsplit is a Linux desktop application for routing audio to multiple Bluetooth
 headsets. Sharing is active only while enabled in the app; Airsplit does not
 change the system-wide default audio output.
 
-## Download
+## Downloads
 
-**Linux x86_64:** [Download Airsplit-x86_64.AppImage](https://raw.githubusercontent.com/Sami-mirza/Air_split/main/Airsplit-x86_64.AppImage)
+### Linux x86_64 - Available
 
-This direct link downloads the current AppImage from the public `main` branch.
-For version-pinned downloads, attach the AppImage to a GitHub Release.
+[Download Airsplit-x86_64.AppImage](https://raw.githubusercontent.com/Sami-mirza/Air_split/main/Airsplit-x86_64.AppImage)
+
+This is the current Linux build. Use it on x86_64 systems only.
+
+### Linux ARM64 (aarch64) - In progress
+
+The ARM64 build is being prepared separately. It will be published in this
+repository after it has been built and tested. Do not use the x86_64 AppImage
+on ARM64 devices.
+
+### Windows - Planned
+
+A Windows build is planned. It is not available yet.
+
+Versioned downloads will be attached to GitHub Releases when published.
 
 ## Install and launch
 
