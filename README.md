@@ -12,11 +12,14 @@ change the system-wide default audio output.
 
 This is the current Linux build. Use it on x86_64 systems only.
 
-### Linux ARM64 (aarch64) - In progress
+### Linux ARM64 (aarch64) - Preview; not runtime-tested
 
-The ARM64 build is being prepared separately. It will be published in this
-repository after it has been built and tested. Do not use the x86_64 AppImage
-on ARM64 devices.
+[Download Airsplit-aarch64.AppImage](https://raw.githubusercontent.com/Sami-mirza/Air_split/main/Airsplit-aarch64.AppImage)
+
+This preview is provided for ARM64 users to try, but has not been runtime-tested
+on ARM64 hardware. Audio routing and Bluetooth headset support are not yet
+verified on this architecture. Use it at your own discretion, and do not use
+the x86_64 AppImage on ARM64 devices.
 
 ### Windows - Planned
 
@@ -35,6 +38,16 @@ curl --fail --location \
   https://raw.githubusercontent.com/Sami-mirza/Air_split/main/Airsplit-x86_64.AppImage
 chmod +x Airsplit-x86_64.AppImage
 ./Airsplit-x86_64.AppImage
+```
+
+For the ARM64 preview, use an ARM64 Linux device and these commands:
+
+```bash
+curl --fail --location \
+  --output Airsplit-aarch64.AppImage \
+  https://raw.githubusercontent.com/Sami-mirza/Air_split/main/Airsplit-aarch64.AppImage
+chmod +x Airsplit-aarch64.AppImage
+./Airsplit-aarch64.AppImage
 ```
 
 If the AppImage reports a FUSE error, try its extraction fallback:
