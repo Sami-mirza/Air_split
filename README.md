@@ -113,6 +113,47 @@ If a command is missing, install the packages above and restart Airsplit. If a
 service is inactive or Airsplit cannot connect to PipeWire or BlueZ, start it
 with your distribution's service manager and try again.
 
+## Publish a GitHub Release
+
+Publish a versioned release from this repository's **Releases** page:
+
+1. Test each AppImage on a Linux machine with the matching CPU architecture.
+   Confirm it launches, can route audio to two paired and connected Bluetooth
+   headsets, and stops sharing when disabled. An architecture that has not
+   passed this test should remain marked as in progress, not as an available
+   download.
+2. Check the asset architecture and make it executable:
+
+   ```bash
+   file Airsplit-x86_64.AppImage
+   chmod +x Airsplit-x86_64.AppImage
+   ```
+
+   For an ARM64 release, check `Airsplit-aarch64.AppImage` on an ARM64 host as
+   well. Do not treat an architecture label or a successful download as a
+   runtime test.
+3. Generate checksums for the exact files being released:
+
+   ```bash
+   sha256sum Airsplit-x86_64.AppImage > SHA256SUMS
+   ```
+
+   Include the ARM64 filename in that command only when that build is included
+   in the release.
+4. Create a tag such as `v1.0.0` for the tested commit. Create a GitHub Release
+   for that tag and attach the tested AppImage file or files and `SHA256SUMS`.
+   Include the supported architecture and system requirements in the release
+   notes, then publish the release.
+5. Verify the published assets and checksums from the release page, and update
+   the Downloads section above to reflect only the architectures included in
+   the release. A stable download URL for a release asset has this form:
+
+   `https://github.com/Sami-mirza/Air_split/releases/latest/download/Airsplit-x86_64.AppImage`
+
+The current [LICENSE](LICENSE) restricts redistribution by others. Before
+publishing, ensure you hold the rights to distribute the application and that
+the bundled third-party components' license and notice requirements are met.
+
 ## License
 
 The original Airsplit work is proprietary. The accompanying [LICENSE](LICENSE)
